@@ -1,0 +1,401 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Difer | Sucursal Machala</title>
+
+<style>
+:root{
+    --rojo:#e30613;
+    --negro:#111;
+    --blanco:#fff;
+    --gris:#f4f4f4;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--blanco);
+    color:var(--negro);
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+header h1{
+    font-size:4rem;
+    text-transform:uppercase;
+    animation:entrada 1s ease;
+}
+
+header span{
+    color:var(--rojo);
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.3rem;
+}
+
+.btn{
+    margin-top:25px;
+    display:inline-block;
+    background:var(--rojo);
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#b0000d;
+}
+
+@keyframes entrada{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:black;
+    z-index:999;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+    display:block;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:var(--rojo);
+}
+
+/* SECCIONES */
+section{
+    padding:80px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+    color:var(--rojo);
+}
+
+/* NOSOTROS */
+.nosotros{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.nosotros img{
+    width:100%;
+    border-radius:15px;
+}
+
+.nosotros p{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+/* PRODUCTOS */
+.productos{
+    background:var(--gris);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+
+.precio{
+    color:var(--rojo);
+    font-weight:bold;
+    font-size:1.2rem;
+}
+
+/* SUCURSAL */
+.sucursal{
+    background:black;
+    color:white;
+    text-align:center;
+}
+
+.sucursal h3{
+    color:var(--rojo);
+    margin-bottom:15px;
+}
+
+/* CONTACTO */
+.contacto-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:var(--rojo);
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#b0000d;
+}
+
+.info{
+    background:#111;
+    color:white;
+    padding:25px;
+    border-radius:10px;
+}
+
+.info p{
+    margin-bottom:15px;
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.nosotros,
+.contacto-container{
+    grid-template-columns:1fr;
+}
+
+header h1{
+    font-size:2.7rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>No Sé <span>Llantas</span></h1>
+    <p>Calidad, seguridad y confianza para tu vehículo</p>
+    <a href="#productos" class="btn">Ver Catálogo</a>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#productos">Llantas</a></li>
+        <li><a href="#sucursal">Sucursal Difer</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<section id="nosotros">
+    <h2 class="titulo">¿Quiénes Somos?</h2>
+
+    <div class="nosotros">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80" alt="llantas">
+
+        <div>
+            <p>
+                En <strong>No Sé Llantas</strong> ofrecemos las mejores llantas
+                para automóviles, camionetas y vehículos comerciales.
+                Nuestro compromiso es brindar productos de calidad,
+                excelente atención y precios competitivos.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="productos" id="productos">
+    <h2 class="titulo">Nuestras Llantas</h2>
+
+    <div class="cards" id="catalogo"></div>
+</section>
+
+<section class="sucursal" id="sucursal">
+    <h2 class="titulo">Sucursal Difer</h2>
+    <h3>Atención especializada</h3>
+    <p>
+        Visita nuestra sucursal Difer para obtener asesoría personalizada,
+        instalación profesional y promociones exclusivas.
+    </p>
+</section>
+
+<section id="ubicacion">
+    <h2 class="titulo">Ubicación</h2>
+
+    <iframe
+        src="https://maps.google.com/maps?q=Guayaquil&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="400"
+        style="border:0;border-radius:10px;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</section>
+
+<section id="contacto">
+    <h2 class="titulo">Contáctanos</h2>
+
+    <div class="contacto-container">
+
+        <form id="formulario">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo" required>
+            <textarea rows="5" placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+
+        <div class="info">
+            <h3>Información</h3>
+            <p>📍 Dirección: Guayaquil, Ecuador</p>
+            <p>📞 Teléfono: +593 999 999 999</p>
+            <p>📧 correo@nosellantas.com</p>
+            <p>🕒 Lunes a Sábado: 08:00 - 18:00</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 No Sé Llantas - Sucursal Difer. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+// Catálogo dinámico
+const llantas = [
+{
+nombre:"Llanta Deportiva",
+precio:"$120",
+img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80"
+},
+{
+nombre:"Llanta Todo Terreno",
+precio:"$180",
+img:"https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80"
+},
+{
+nombre:"Llanta Premium",
+precio:"$220",
+img:"https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+}
+];
+
+const catalogo = document.getElementById("catalogo");
+
+llantas.forEach(llanta=>{
+catalogo.innerHTML += `
+<div class="card">
+    <img src="${llanta.img}" alt="${llanta.nombre}">
+    <h3>${llanta.nombre}</h3>
+    <p class="precio">${llanta.precio}</p>
+</div>
+`;
+});
+
+// Formulario
+document.getElementById("formulario").addEventListener("submit",(e)=>{
+    e.preventDefault();
+    alert("¡Gracias por contactarnos! Te responderemos pronto.");
+});
+</script>
+
+</body>
+</html>
+```
